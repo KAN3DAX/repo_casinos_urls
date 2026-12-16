@@ -8,3 +8,5 @@ ovibet.com
 stake.com
 coolbet.com
 tonybet.com
+*.stake.com
+stake.*
