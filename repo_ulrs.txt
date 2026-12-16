@@ -10,3 +10,4 @@ coolbet.com
 tonybet.com
 *.stake.com
 stake.*
+as.com
