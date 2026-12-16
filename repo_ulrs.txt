@@ -11,3 +11,4 @@ tonybet.com
 *.stake.com
 stake.*
 as.com
+www.stake.com
